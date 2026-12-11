@@ -15,10 +15,10 @@ UCI Machine Learning Repository. Fanaee-T, Hadi, and Gama, Joao, "Event labeling
 ensemble detectors and background knowledge", *Progress in Artificial Intelligence* (2013).
 Licensed CC BY 4.0.
 
-- `data/day.csv` is the complete original file (731 days, 2011-01-01 to 2012-12-31).
+- `data/day.csv` is the complete original file (731 days, 01/01/2011 to 12/31/2012).
 - `data/day_sample.csv` is the **default input**: the first 40 real days (Jan 1 - Feb 9, 2011)
   plus three rows added on purpose to exercise the cleaning steps: one duplicate day
-  (2011-01-10), one blank `cnt` (2011-02-10) and one non-numeric `cnt` (2011-02-11).
+  (01/10/2022), one blank `cnt` (02/20/2011) and one non-numeric `cnt` (02/11/2011).
 
 ## Requirements
 
