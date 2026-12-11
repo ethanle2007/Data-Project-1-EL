@@ -38,6 +38,13 @@ docker run --rm -v "$(pwd)/output:/app/output" bike-etl
 docker run --rm --entrypoint pytest bike-etl -q
 ```
 
+### Run the published image (no build needed)
+
+```bash
+mkdir -p output
+docker run --rm -v "$(pwd)/output:/app/output" ghcr.io/ethanle2007/bike-etl:v1.0
+```
+
 On Windows PowerShell use `${PWD}` instead of `$(pwd)`.
 
 ### Run on the full dataset (optional)
