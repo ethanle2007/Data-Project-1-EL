@@ -1,4 +1,4 @@
-# Bike Sharing ETL Pipeline (containerized)
+# Bike Sharing ETL Pipeline
 
 Data Project 1 - DS 2022. A single Docker container extracts the UCI **Bike Sharing** daily data, cleans it, aggregates rentals **per month**, and saves the result to a host-mounted folder.
 
