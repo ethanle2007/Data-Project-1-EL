@@ -103,3 +103,7 @@ Dockerfile, .dockerignore, pyproject.toml, uv.lock, LICENSE, .env.example
 ## License
 
 MIT - see [LICENSE](LICENSE).
+
+## Architecture Diagram
+
+https://github.com/ethanle2007/Data-Project-1-EL/blob/main/assets/ETL%20architecture.pdf
